@@ -7,7 +7,7 @@ const poets = [
     years: "1441—1501",
     bio: "G'azal mulkining sultoni, turkiy adabiyotning eng yorqin yulduzi.",
     poemCount: "120+",
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=600&q=80",
+    image: "https://ginnes.uz/sites/default/files/2023-12/Alisher%20Navoiy%20faktlar.jpg",
     featured: true,
   },
   {
@@ -16,7 +16,7 @@ const poets = [
     years: "1915—1996",
     bio: "XX asr o'zbek adabiyotining yorqin vakili, nozik lirika ustasi.",
     poemCount: "80+",
-    image: "https://images.unsplash.com/photo-1544717305-2782549b5136?w=600&q=80",
+    image: "https://api.nsumt.uz/uploads/fff5cf12-dfdc-429a-b596-57a07380488b_Zulfiya.webp",
   },
   {
     slug: "vohidov",
@@ -24,7 +24,7 @@ const poets = [
     years: "1936—2016",
     bio: "O'zbekiston xalq shoiri, vatanparvarlik mavzusidagi asarlari bilan mashhur.",
     poemCount: "95+",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6cyjHbx4hyjYjXWbxKYHRCFUWA2mU-P2CZbJQxmRC-_DHMJ9JfcX8zFuU&s=10",
   },
   {
     slug: "oripov",
@@ -32,7 +32,7 @@ const poets = [
     years: "1941—2016",
     bio: "O'zbekiston Qahramoni, xalq shoiri, chuqur falsafiy lirika muallifi.",
     poemCount: "110+",
-    image: "https://images.unsplash.com/photo-1552058544-f2b08422138a?w=600&q=80",
+    image: "https://www.ziyouz.uz/wp-content/uploads/2016/11/abdulla_oripov12.jpg",
   },
   {
     slug: "mashrab",
@@ -40,7 +40,7 @@ const poets = [
     years: "1657—1711",
     bio: "Mumtoz o'zbek adabiyotining betakror qalandar shoiri.",
     poemCount: "60+",
-    image: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=600&q=80",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKp1w3gBKV-w9BTTQg0k5vNuXq0DovFdBvNU4ZcfJ5DvAgBUofbnaFAEmL&s=10",
   },
   {
     slug: "bobur",
@@ -48,7 +48,7 @@ const poets = [
     years: "1483—1530",
     bio: "Shoir, davlat arbobi va Boburnoma muallifi.",
     poemCount: "70+",
-    image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=600&q=80",
+    image: "https://upload.wikimedia.org/wikipedia/commons/c/c8/Zahiriddin_Muhammad_Bobur.jpg",
   },
 ];
 
