@@ -64,7 +64,7 @@ export default function Hero() {
               <img
                 alt="Shoirning qora-oq portreti"
                 className="w-full h-full object-cover filter grayscale contrast-125"
-                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=800&q=80"
+                src="https://ismlar.com/media/463/100149636.jpg"
               />
               <div className="absolute -left-6 bottom-12 flex items-start gap-2 bg-cream p-3 border border-ink shadow-[4px_4px_0px_#1a1a1a]">
                 <div className="w-px h-12 border-l border-dashed border-ink mt-1" />
@@ -95,7 +95,7 @@ export default function Hero() {
               <img
                 alt="Abstrakt siyoh tekstura"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?w=600&q=80"
+                src="https://oyina.uz/storage/generations/March2022/BCRIeH59y2j5tsmcirfF.jpg"
               />
               <div className="absolute inset-0 bg-ink/30 flex items-center justify-center">
                 <span className="font-display text-headline-md text-cream mix-blend-overlay opacity-90 uppercase tracking-widest transform -rotate-12">
